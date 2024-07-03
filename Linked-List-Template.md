@@ -2,7 +2,7 @@ This has the information related to my Linked List template work under linked-li
 * test_template.c
 * template.c
 * template.h
-* corresponding object files and main_template
+* corresponding object files and main_template executable
 
 ***
 
