@@ -5,7 +5,11 @@ This page will have details on each specific mini-project I worked on.
 Each linked project has the following:
 * File Names and Locations
 * Goals
-* Function names, parameters, return values + meaning, and functionality
+* Function 
+> * Names
+> * Parameters
+> * Return Values & Meaning
+> * Functionality
 * GCC Commands to compile and link the files to the associated mini-project
 
 ***
