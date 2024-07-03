@@ -8,7 +8,7 @@ Each linked project has the following:
 * Function 
 > * Names
 > * Parameters
-> * Return Values & Meaning
+> * Return Value/s & Meaning
 > * Functionality
 * GCC Commands to compile and link the files to the associated mini-project
 
